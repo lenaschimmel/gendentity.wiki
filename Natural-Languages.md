@@ -9,7 +9,7 @@ German has three grammatical genders: male, female and neutrum. The neutrum is o
 
 German has distinct pronouns for singular and plural. The 3rd person singular has three gender forms, one for each male, female and neutral. The plural is not gendered, theres only one form, but the 3rd person plural has the same word ("Sie") as the female 3rd person singular.
 
-(More info to be added later)
+_(More info to be added later)_
 
 ## Italian
 
