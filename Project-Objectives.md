@@ -1,0 +1,3 @@
+* Automated translation of gendered text to gender-neutral text
+* Collecting strucured data about all the existing genders and pronouns
+* ...
