@@ -1,0 +1,1 @@
+A experimental mailing list has been set up at gendentity@login.coopdot.com but it doesn't work so we will probably go for riseup or something.
