@@ -13,6 +13,6 @@ Some notes on how Bucket (which seems to be something like a chat bot?) handles 
 
 ## http://www.yaygender.net/
 
-## http://43epnd.axshare.com/gender.html
+## [#genderUX](http://43epnd.axshare.com/gender.html)
 
 ## add other projects here
