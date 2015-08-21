@@ -1,1 +1,1 @@
-A experimental mailing list has been set up at gendentity@login.coopdot.com but it doesn't work so we will probably go for riseup or something.
+A experimental mailing list has been set up at gendentity@login.coopdot.com but it doesn't work so we will probably go for riseup or something. We are waiting for riseup to approve our request to start a list there.
