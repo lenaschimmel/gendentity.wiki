@@ -1,8 +1,8 @@
-**Here is a place to discuss general frustrations with gender diversity today. **
+**Here is a place to discuss general frustrations with gender diversity today.**
 
 
 
-**What is your hope for the future of gender politics? **
+**What is your hope for the future of gender politics?**
 
 
 
