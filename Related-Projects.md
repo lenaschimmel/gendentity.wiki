@@ -13,4 +13,7 @@ Some notes on how Bucket (which seems to be something like a chat bot?) handles 
 
 ## http://www.yaygender.net/
 
+## [Office for Diversity and Inclusion](http://diversity.utk.edu/2015/08/pronouns/)
+Academic effort on inclusion via pronouns.
+
 ## add other projects here
