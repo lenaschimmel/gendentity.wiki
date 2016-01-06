@@ -2,7 +2,7 @@
 
 _At the [32C3](https://events.ccc.de/congress/2015/wiki/Main_Page), we had two spontanous meetings to advance the Gendentity project. We wanted to focus on something that we could implement, or at least specify, **right now**._
 
-_We came up with some notes, and I'll try to enrich them with some context now._
+_We came up with some notes (original version [here](http://pad.someserver.de/ep/pad/view/gendentity/G2kwJVPa79)), and I'll try to enrich them with some context now._
 
 ## Why represent gender in software?
 
